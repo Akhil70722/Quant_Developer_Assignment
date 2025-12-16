@@ -1,0 +1,42 @@
+{
+  "name": "quant-analytics-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.6.2",
+    "plotly.js": "^2.27.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-plotly.js": "^2.6.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^3.5.0"
+  },
+  "scripts": {
+    "start": "cross-env GENERATE_SOURCEMAP=false WATCHPACK_POLLING=true NODE_OPTIONS=\"--max-old-space-size=8192 --no-deprecation\" react-scripts start",
+    "dev": "cross-env GENERATE_SOURCEMAP=false WATCHPACK_POLLING=true NODE_OPTIONS=\"--max-old-space-size=8192 --no-deprecation\" react-scripts start",
+    "build": "cross-env NODE_OPTIONS=\"--max-old-space-size=8192 --no-deprecation\" react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "clean": "rm -rf node_modules/.cache build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
